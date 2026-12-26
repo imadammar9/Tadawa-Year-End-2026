@@ -188,6 +188,7 @@ html.en .avatar{left:auto;right:230px}
 /* agenda path */
 .apath{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:30px;margin-top:90px}
 .apath::before{content:"";position:absolute;top:70px;inset-inline:8%;height:4px;background:repeating-linear-gradient(90deg,var(--teal-300) 0 14px,transparent 14px 26px);animation:dash 1.4s linear infinite;background-size:26px 4px}
+html:not(.en) .apath::before{animation-direction:reverse}
 @keyframes dash{to{background-position:26px 0}}
 .ag{position:relative;text-align:center}
 .ag .dot{width:140px;height:140px;margin:0 auto 30px;border-radius:50%;background:var(--white);border:3px solid var(--teal);color:var(--teal);display:grid;place-items:center;font-size:60px;position:relative;box-shadow:var(--shadow-2)}
@@ -433,7 +434,7 @@ html .postcard.one .sign,html.en .postcard.one .sign{font-size:40px;margin-top:5
 <section class="slide light"><div class="pad">
 <p class="eyebrow" data-a  data-en="Agenda">جدول الاجتماع</p>
 <h2 data-a  data-en="One hour to &lt;em&gt;close the year together&lt;/em&gt;">ساعة واحدة <em>لنختم العام معاً</em></h2>
-<div class="apath"><div class="ag k" data-a><div class="dot"><i data-i="chart"></i><b>1</b></div><h3  data-en="&lt;span class=&quot;num&quot;&gt;2026&lt;/span&gt; in review">حصاد <span class="num">2026</span></h3><span class="min">15 min</span></div><div class="ag" data-a><div class="dot"><i data-i="heart"></i><b>2</b></div><h3  data-en="Farewell, Dr. Aya">وداع د. آية</h3><span class="min">10 min</span></div><div class="ag" data-a><div class="dot"><i data-i="star"></i><b>3</b></div><h3  data-en="Welcome, Dr. Dima">أهلاً د. ديما</h3><span class="min">10 min</span></div><div class="ag" data-a><div class="dot"><i data-i="flag"></i><b>4</b></div><h3  data-en="Looking at &lt;span class=&quot;num&quot;&gt;2027&lt;/span&gt;">نظرة على <span class="num">2027</span></h3><span class="min">10 min</span></div><div class="ag" data-a><div class="dot"><i data-i="message"></i><b>5</b></div><h3  data-en="Q&amp;amp;A">أسئلة ونقاش</h3><span class="min">10 min</span></div></div>
+<div class="apath"><div class="ag k" data-a><div class="dot"><i data-i="chart"></i><b>1</b></div><h3  data-en="&lt;span class=&quot;num&quot;&gt;2026&lt;/span&gt; in review">حصاد <span class="num">2026</span></h3><span class=min data-en="15 min">15 دقيقة</span></div><div class="ag" data-a><div class="dot"><i data-i="heart"></i><b>2</b></div><h3  data-en="Farewell, Dr. Aya">وداع د. آية</h3><span class=min data-en="10 min">10 دقائق</span></div><div class="ag" data-a><div class="dot"><i data-i="star"></i><b>3</b></div><h3  data-en="Welcome, Dr. Dima">أهلاً د. ديما</h3><span class=min data-en="10 min">10 دقائق</span></div><div class="ag" data-a><div class="dot"><i data-i="flag"></i><b>4</b></div><h3  data-en="Looking at &lt;span class=&quot;num&quot;&gt;2027&lt;/span&gt;">نظرة على <span class="num">2027</span></h3><span class=min data-en="10 min">10 دقائق</span></div><div class="ag" data-a><div class="dot"><i data-i="message"></i><b>5</b></div><h3  data-en="Q&amp;amp;A">أسئلة ونقاش</h3><span class=min data-en="10 min">10 دقائق</span></div></div>
 <div class="tip" data-a style="margin-top:80px"><i data-i="video"></i><span  data-en="Cameras on if you can, mics muted when not speaking, and raise your hand for questions.">نرجو تشغيل الكاميرا إن أمكن، وكتم الميكروفون عند عدم الحديث، واستخدام زر رفع اليد للأسئلة.</span></div>
 </div><div class="foot"><img src="img/logo-color.svg" alt=""><span class="pg">02</span></div></section>
 
@@ -441,7 +442,7 @@ html .postcard.one .sign,html.en .postcard.one .sign{font-size:40px;margin-top:5
 <p class="eyebrow" data-a  data-en="Tadawa in numbers">تداوىٰ بالأرقام</p>
 <h2 data-a  data-en="Numbers &lt;em&gt;this team&lt;/em&gt; made happen">أرقام صنعها <em>هذا الفريق</em></h2>
 <div class="nb">
-<div class="stat hero big1" data-a><div class="si"><i data-i="activity"></i></div><div class="v" data-count="4900" data-suf="+">4,900+</div><div class=k data-en="Visits since April">زيارة منذ نيسان</div></div>
+<div class="stat hero big1" data-a><div class="si"><i data-i="activity"></i></div><div class="v" data-count="5000" data-suf="+">5,000+</div><div class=k data-en="Visits since April">زيارة منذ نيسان</div></div>
 <div class="stat" data-a><div class="si"><i data-i="pin"></i></div><div class="v" data-count="3" data-suf="">3</div><div class=k data-en="Clinics: Amman, Al Tafileh, Irbid">مراكز: عمّان، الطفيلة، إربد</div></div>
 <div class="stat" data-a><div class="si"><i data-i="users"></i></div><div class="v" data-count="30" data-suf="+">30+</div><div class=k data-en="Colleagues on the team">زميلاً وزميلة في الفريق</div></div>
 <div class="stat wide" data-a><img src="img/app-home.jpg" alt=""><div class="si"><i data-i="clock"></i></div><div class="v">24/7</div><div class=k data-en="Doctors on the app">أطباء عبر التطبيق</div></div>
@@ -924,7 +925,7 @@ html.en .sgrid.big .scard p{font-size:27px}
   // a faint heartbeat runs into the footer logo, the way the line runs through the wordmark
   slides.forEach(function(sl){
     if(!sl.querySelector('.foot img')) return;
-    var hb=document.createElement('div'); hb.className='hb';
+    var hb=document.createElement('div'); hb.className='hb'; hb.dataset.foot='1';
     hb.dataset.peak='.12'; hb.dataset.s='.3'; hb.dataset.tone=sl.classList.contains('light')?'faint':'darkfaint';
     hb.style.cssText='top:1016px;left:210px;right:auto;width:1440px';
     sl.insertBefore(hb,sl.firstChild);
@@ -943,11 +944,12 @@ html.en .sgrid.big .scard p{font-size:27px}
     });
   }
 
+  function isRtl(el){return !!el.dataset.foot&&!document.documentElement.classList.contains('en')}
   function drawHB(el,delay,dur){
     if(reduce) return;
     var L=el._base.getTotalLength();
     el._base.style.strokeDasharray=L;
-    anims.push(el._base.animate([{strokeDashoffset:L},{strokeDashoffset:0}],{duration:dur||1900,delay:delay,easing:'cubic-bezier(.65,0,.35,1)',fill:'backwards'}));
+    anims.push(el._base.animate([{strokeDashoffset:isRtl(el)?-L:L},{strokeDashoffset:0}],{duration:dur||1900,delay:delay,easing:'cubic-bezier(.65,0,.35,1)',fill:'backwards'}));
     anims.push(el._dash.animate([{opacity:0},{opacity:1}],{duration:400,delay:delay+(dur||1900)*.55,fill:'backwards'}));
   }
   function traceHB(el,delay,once){
@@ -955,7 +957,7 @@ html.en .sgrid.big .scard p{font-size:27px}
     var L=el._base.getTotalLength(), seg=Math.min(260,L*.14);
     var tr=el._trace; tr.style.opacity=1; tr.style.strokeDasharray=seg+' '+(L+seg*2);
     var dur=Math.max(2600,L/0.75);
-    var a=tr.animate([{strokeDashoffset:seg},{strokeDashoffset:-L,offset:.72},{strokeDashoffset:-L}],{duration:dur,delay:delay,iterations:once?1:Infinity,easing:'linear',fill:once?'both':'backwards'});
+    var a=tr.animate(isRtl(el)?[{strokeDashoffset:-L},{strokeDashoffset:seg,offset:.72},{strokeDashoffset:seg}]:[{strokeDashoffset:seg},{strokeDashoffset:-L,offset:.72},{strokeDashoffset:-L}],{duration:dur,delay:delay,iterations:once?1:Infinity,easing:'linear',fill:once?'both':'backwards'});
     loops.push(a);
   }
   function stopLoops(){loops.forEach(function(a){a.cancel()}); loops=[]; timers.forEach(clearInterval); timers=[]; tourStop&&tourStop();}
